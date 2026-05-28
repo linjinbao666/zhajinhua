@@ -1,0 +1,14 @@
+{
+  "name": "zhajinhua-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning index.js",
+    "start": "node --disable-warning=ExperimentalWarning index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "zhajinhua",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w web",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build -w web",
+    "test": "npm run test -w web",
+    "start": "npm run start -w server"
+  }
+}
